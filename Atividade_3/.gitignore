@@ -1,0 +1,6 @@
+imagens_redimensionadas/imagem_8K_interpolada.pgm
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+*.zip
